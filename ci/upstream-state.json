@@ -290,7 +290,7 @@
     "notice_scan_complete": true
   },
   "AZAZ78/weewx-knx": {
-    "captured_at": "2026-11-24T14:14:32.439247+00:00",
+    "captured_at": "2026-12-01T21:56:06.896600+00:00",
     "items": {
       "1": {
         "title": "this extension has a page in the weewx wiki with instructions",
@@ -305,7 +305,7 @@
     "notice_scan_complete": true
   },
   "Jterrettaz/weewx-windy": {
-    "captured_at": "2026-11-24T14:14:31.825921+00:00",
+    "captured_at": "2026-12-01T21:56:06.543119+00:00",
     "items": {},
     "notices": {
       "license": "94a045322262546cfb9d72561e1d587b5c2ffb1e"
@@ -313,7 +313,7 @@
     "notice_scan_complete": true
   },
   "Millardiang/weewx-meteoalarm": {
-    "captured_at": "2026-11-24T14:14:33.273897+00:00",
+    "captured_at": "2026-12-01T21:56:07.800790+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -321,7 +321,7 @@
     "notice_scan_complete": true
   },
   "bburton/weewx-columbia-ms": {
-    "captured_at": "2026-11-24T14:14:33.547547+00:00",
+    "captured_at": "2026-12-01T21:56:07.902245+00:00",
     "items": {},
     "notices": {
       "license": "94a045322262546cfb9d72561e1d587b5c2ffb1e"
@@ -329,7 +329,7 @@
     "notice_scan_complete": true
   },
   "chaunceygardiner/weewx-exfoliation": {
-    "captured_at": "2026-11-24T14:14:33.974485+00:00",
+    "captured_at": "2026-12-01T21:56:08.260450+00:00",
     "items": {},
     "notices": {
       "license": "94a045322262546cfb9d72561e1d587b5c2ffb1e",
@@ -338,7 +338,7 @@
     "notice_scan_complete": true
   },
   "chaunceygardiner/weewx-weatherboard": {
-    "captured_at": "2026-11-24T14:14:34.724388+00:00",
+    "captured_at": "2026-12-01T21:56:08.998203+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
@@ -348,7 +348,7 @@
     "notice_scan_complete": true
   },
   "evilbunny2008/AggregatedValues": {
-    "captured_at": "2026-11-24T14:14:36.496444+00:00",
+    "captured_at": "2026-12-01T21:56:10.271098+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -356,7 +356,7 @@
     "notice_scan_complete": true
   },
   "hilman2/weewx-ultimate-push": {
-    "captured_at": "2026-11-24T14:14:47.934005+00:00",
+    "captured_at": "2026-12-01T21:56:20.705426+00:00",
     "items": {
       "34": {
         "title": "An upload can overtake the one sent before it",
@@ -527,7 +527,7 @@
     "notice_scan_complete": true
   },
   "inguy24/weewx-openweather_API": {
-    "captured_at": "2026-11-24T14:14:40.777093+00:00",
+    "captured_at": "2026-12-01T21:56:13.459847+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -535,7 +535,7 @@
     "notice_scan_complete": true
   },
   "knight-of-ni/WeeWX-SetProcessName": {
-    "captured_at": "2026-11-24T14:14:41.490840+00:00",
+    "captured_at": "2026-12-01T21:56:14.465502+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -543,7 +543,7 @@
     "notice_scan_complete": true
   },
   "matthewwall/weewx-amphibian": {
-    "captured_at": "2026-11-24T14:14:41.795706+00:00",
+    "captured_at": "2026-12-01T21:56:14.701291+00:00",
     "items": {},
     "notices": {
       "license": "94a045322262546cfb9d72561e1d587b5c2ffb1e"
@@ -551,7 +551,7 @@
     "notice_scan_complete": true
   },
   "n2ee/weewx-id5001": {
-    "captured_at": "2026-11-24T14:14:42.085027+00:00",
+    "captured_at": "2026-12-01T21:56:14.549966+00:00",
     "items": {},
     "notices": {
       "LICENSE": "ea97251003d0f46c0ba1b0eca493c6c229f9322b"
@@ -559,15 +559,22 @@
     "notice_scan_complete": true
   },
   "poblabs/weewx-belchertown": {
-    "captured_at": "2026-11-24T14:14:42.939706+00:00",
-    "items": {},
+    "captured_at": "2026-12-01T21:56:16.090313+00:00",
+    "items": {
+      "1034": {
+        "title": "Daily charts invisible when data points are 10 minutes apart \u2013 Belchertown 3.2.3",
+        "url": "https://github.com/poblabs/weewx-belchertown/issues/1034",
+        "kind": "issue",
+        "digest": "e65cf1e56807b022f8748a624f5c060c1773e22a6201d685b12a6325e906006f"
+      }
+    },
     "notices": {
       "LICENSE": "94a9ed024d3859793618152ea559a168bbcbb5e2"
     },
     "notice_scan_complete": true
   },
   "roe-dl/weewx-DWD": {
-    "captured_at": "2026-11-24T14:14:43.687221+00:00",
+    "captured_at": "2026-12-01T21:56:16.093372+00:00",
     "items": {
       "67": {
         "title": "Biowetter ben\u00f6tigt zus\u00e4tzliche Styles",
@@ -582,7 +589,7 @@
     "notice_scan_complete": true
   },
   "roe-dl/weewx-precipmeter": {
-    "captured_at": "2026-11-24T14:14:43.535567+00:00",
+    "captured_at": "2026-12-01T21:56:15.818485+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -590,7 +597,7 @@
     "notice_scan_complete": true
   },
   "roe-dl/weewx-skymap-almanac": {
-    "captured_at": "2026-11-24T14:14:44.369502+00:00",
+    "captured_at": "2026-12-01T21:56:16.784493+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -598,7 +605,7 @@
     "notice_scan_complete": true
   },
   "roe-dl/weewx-svg2png": {
-    "captured_at": "2026-11-24T14:14:44.912540+00:00",
+    "captured_at": "2026-12-01T21:56:17.263655+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -606,7 +613,7 @@
     "notice_scan_complete": true
   },
   "smeisens/weewx-wundergroundlike": {
-    "captured_at": "2026-11-24T14:14:45.142499+00:00",
+    "captured_at": "2026-12-01T21:56:17.288307+00:00",
     "items": {},
     "notices": {
       "LICENSE.txt": "94a045322262546cfb9d72561e1d587b5c2ffb1e"
@@ -614,7 +621,7 @@
     "notice_scan_complete": true
   },
   "weewx-contrib/weewx-rtldavis": {
-    "captured_at": "2026-11-24T14:14:46.641027+00:00",
+    "captured_at": "2026-12-01T21:56:18.397087+00:00",
     "items": {},
     "notices": {
       "LICENSE.md": "f9d60c1a4ed87650f91e2090ef266cbfecd8f59b"
@@ -622,7 +629,7 @@
     "notice_scan_complete": true
   },
   "weewx-mqtt/subscribe": {
-    "captured_at": "2026-11-24T14:14:50.584780+00:00",
+    "captured_at": "2026-12-01T21:56:21.838214+00:00",
     "items": {
       "13": {
         "title": "First-time install failure",
@@ -667,7 +674,7 @@
     "notice_scan_complete": true
   },
   "weewx-packages/weewx-ecowitt-http-push": {
-    "captured_at": "2026-11-24T14:14:49.288752+00:00",
+    "captured_at": "2026-12-01T21:56:20.916688+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -2028,7 +2035,7 @@
     "notice_scan_complete": true
   },
   "daduke/ventusw820": {
-    "captured_at": "2026-11-24T14:14:35.721522+00:00",
+    "captured_at": "2026-12-01T21:56:09.937785+00:00",
     "items": {
       "3": {
         "title": "Move to python 3?",
@@ -2047,7 +2054,7 @@
     "notice_scan_complete": true
   },
   "dkmcode/weewx-observerip": {
-    "captured_at": "2026-11-24T14:14:39.835647+00:00",
+    "captured_at": "2026-12-01T21:56:13.264407+00:00",
     "items": {
       "3": {
         "title": "Python3 compatibility",
@@ -2074,7 +2081,7 @@
     "notice_scan_complete": true
   },
   "gitlab.com/ngulden/niculskin": {
-    "captured_at": "2026-11-24T14:14:39.429332+00:00",
+    "captured_at": "2026-12-01T21:56:12.370143+00:00",
     "items": {
       "21": {
         "title": "language is always english if weewx > 4.5.1",
@@ -2108,7 +2115,7 @@
     "notice_scan_complete": true
   },
   "teeks99/weewx-json": {
-    "captured_at": "2026-11-24T14:14:49.387024+00:00",
+    "captured_at": "2026-12-01T21:56:20.837070+00:00",
     "items": {
       "15": {
         "title": "Add UV Index and Radiation",
@@ -2637,7 +2644,7 @@
     "notice_scan_complete": true
   },
   "Drealine/weatherlinklive-driver-weewx": {
-    "captured_at": "2026-11-24T14:14:33.316500+00:00",
+    "captured_at": "2026-12-01T21:56:07.605758+00:00",
     "items": {
       "30": {
         "title": "WeeWX 5 - Cannot load configurator for WLLDriver",
@@ -2664,7 +2671,7 @@
     "notice_scan_complete": true
   },
   "Millardiang/weewx-Belchertown-MQTT-Cloudflare-Tunnel": {
-    "captured_at": "2026-11-24T14:14:32.058876+00:00",
+    "captured_at": "2026-12-01T21:56:06.471448+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -2672,13 +2679,13 @@
     "notice_scan_complete": true
   },
   "dennypage/weewx-hubitat": {
-    "captured_at": "2026-11-24T14:14:35.018136+00:00",
+    "captured_at": "2026-12-01T21:56:09.044552+00:00",
     "items": {},
     "notices": {},
     "notice_scan_complete": true
   },
   "dieseld23/weewx-dark": {
-    "captured_at": "2026-11-24T14:14:35.626374+00:00",
+    "captured_at": "2026-12-01T21:56:09.598459+00:00",
     "items": {},
     "notices": {
       "LICENSE": "1367570a03e20322541291f385fb204b7cc7b53c",
@@ -2688,7 +2695,7 @@
     "notice_scan_complete": true
   },
   "inguy24/weewx-airvisual": {
-    "captured_at": "2026-11-24T14:14:38.318210+00:00",
+    "captured_at": "2026-12-01T21:56:11.835774+00:00",
     "items": {
       "1": {
         "title": "Error installing extension",
@@ -2703,7 +2710,7 @@
     "notice_scan_complete": true
   },
   "inguy24/weewx-noaa_marine_API": {
-    "captured_at": "2026-11-24T14:14:40.340895+00:00",
+    "captured_at": "2026-12-01T21:56:13.371771+00:00",
     "items": {
       "1": {
         "title": "install on Weewx v5.3.1",
@@ -2718,7 +2725,7 @@
     "notice_scan_complete": true
   },
   "weewx-contrib/weewx-realtime_gauge-data": {
-    "captured_at": "2026-11-24T14:14:46.366081+00:00",
+    "captured_at": "2026-12-01T21:56:18.437179+00:00",
     "items": {},
     "notices": {
       "LICENSE": "9cecc1d4669ee8af2ca727a5d8cde10cd8b2d7cc",
@@ -2727,7 +2734,7 @@
     "notice_scan_complete": true
   },
   "weewx-mqtt/plugin-loopdata": {
-    "captured_at": "2026-11-24T14:14:47.908340+00:00",
+    "captured_at": "2026-12-01T21:56:19.740234+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -3193,7 +3200,7 @@
     "notice_scan_complete": true
   },
   "weewx-packages/weewx-package-manager": {
-    "captured_at": "2026-11-24T14:14:49.437517+00:00",
+    "captured_at": "2026-12-01T21:56:21.951310+00:00",
     "items": {},
     "notices": {
       "LICENSE.txt": "94a045322262546cfb9d72561e1d587b5c2ffb1e"
