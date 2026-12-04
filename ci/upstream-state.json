@@ -1564,7 +1564,7 @@
     "notice_scan_complete": true
   },
   "Cosmospacedog/Gill-WeeWX": {
-    "captured_at": "2026-11-27T13:08:10.225681+00:00",
+    "captured_at": "2026-12-04T13:49:34.399390+00:00",
     "items": {},
     "notices": {
       "LICENSE": "52d26ec8f48a0ee7bd2b373be19fcef28e9deddc"
@@ -1572,15 +1572,8 @@
     "notice_scan_complete": true
   },
   "Millardiang/weewx-divumwx": {
-    "captured_at": "2026-11-27T13:08:10.928052+00:00",
-    "items": {
-      "78": {
-        "title": "Feature request: German translation for the astronomy section (happy to contribute)",
-        "url": "https://github.com/Millardiang/weewx-divumwx/issues/78",
-        "kind": "issue",
-        "digest": "dde4d2b12d349ea133bd2e43710d0c072ad3fd8ca77f2eaf253c7231931df174"
-      }
-    },
+    "captured_at": "2026-12-04T13:49:34.544569+00:00",
+    "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
       "divumwx/css/fonts/OFL.txt": "5bb330e992aa09bb1c4bb5afbfd39b2928c30e06",
@@ -1590,7 +1583,7 @@
     "notice_scan_complete": true
   },
   "chaunceygardiner/weewx-airlink": {
-    "captured_at": "2026-11-27T13:08:11.737027+00:00",
+    "captured_at": "2026-12-04T13:49:35.407740+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
@@ -1599,7 +1592,7 @@
     "notice_scan_complete": true
   },
   "chaunceygardiner/weewx-ip100": {
-    "captured_at": "2026-11-27T13:08:11.559823+00:00",
+    "captured_at": "2026-12-04T13:49:35.611984+00:00",
     "items": {},
     "notices": {
       "license": "94a045322262546cfb9d72561e1d587b5c2ffb1e"
@@ -1607,7 +1600,7 @@
     "notice_scan_complete": true
   },
   "chaunceygardiner/weewx-skyfield": {
-    "captured_at": "2026-11-27T13:08:12.421043+00:00",
+    "captured_at": "2026-12-04T13:49:35.694705+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -1615,7 +1608,7 @@
     "notice_scan_complete": true
   },
   "ktrue/weewx-saratoga": {
-    "captured_at": "2026-11-27T13:08:15.989392+00:00",
+    "captured_at": "2026-12-04T13:49:38.488341+00:00",
     "items": {
       "1": {
         "title": "Update WEEWXtags.php.tmpl with WEEWX's indoor humidity into WEEWXtags.php corresponding indoorhumidity",
@@ -1631,7 +1624,7 @@
     "notice_scan_complete": true
   },
   "matthewwall/weewx-as3935": {
-    "captured_at": "2026-11-27T13:08:13.758158+00:00",
+    "captured_at": "2026-12-04T13:49:36.774018+00:00",
     "items": {},
     "notices": {
       "license": "94a045322262546cfb9d72561e1d587b5c2ffb1e"
@@ -1639,31 +1632,31 @@
     "notice_scan_complete": true
   },
   "matthewwall/weewx-emoncms": {
-    "captured_at": "2026-11-27T13:08:15.315835+00:00",
+    "captured_at": "2026-12-04T13:49:38.353437+00:00",
     "items": {},
     "notices": {},
     "notice_scan_complete": true
   },
   "matthewwall/weewx-thingspeak": {
-    "captured_at": "2026-11-27T13:08:17.699140+00:00",
+    "captured_at": "2026-12-04T13:49:39.492181+00:00",
     "items": {},
     "notices": {},
     "notice_scan_complete": true
   },
   "matthewwall/weewx-wbug": {
-    "captured_at": "2026-11-27T13:08:18.671933+00:00",
+    "captured_at": "2026-12-04T13:49:40.426381+00:00",
     "items": {},
     "notices": {},
     "notice_scan_complete": true
   },
   "matthewwall/weewx-wetter": {
-    "captured_at": "2026-11-27T13:08:18.980609+00:00",
+    "captured_at": "2026-12-04T13:49:40.476774+00:00",
     "items": {},
     "notices": {},
     "notice_scan_complete": true
   },
   "open-astro/wp-weewx": {
-    "captured_at": "2026-11-27T13:08:19.590369+00:00",
+    "captured_at": "2026-12-04T13:49:41.365134+00:00",
     "items": {},
     "notices": {
       "LICENSE.md": "fb7bf50a4381735e6f539a2662af1d7a1bd66918"
@@ -1671,7 +1664,7 @@
     "notice_scan_complete": true
   },
   "roe-dl/weewx-photovoltaics": {
-    "captured_at": "2026-11-27T13:08:20.076598+00:00",
+    "captured_at": "2026-12-04T13:49:41.485590+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -1679,7 +1672,7 @@
     "notice_scan_complete": true
   },
   "roe-dl/weewx-sqlupload": {
-    "captured_at": "2026-11-27T13:08:20.434570+00:00",
+    "captured_at": "2026-12-04T13:49:41.441795+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -1687,7 +1680,7 @@
     "notice_scan_complete": true
   },
   "roe-dl/weewx-wns": {
-    "captured_at": "2026-11-27T13:08:20.942898+00:00",
+    "captured_at": "2026-12-04T13:49:42.357418+00:00",
     "items": {},
     "notices": {
       "license": "94a045322262546cfb9d72561e1d587b5c2ffb1e"
@@ -1695,7 +1688,7 @@
     "notice_scan_complete": true
   },
   "sbsrouteur/weewx-PiSenseHat": {
-    "captured_at": "2026-11-27T13:08:21.407298+00:00",
+    "captured_at": "2026-12-04T13:49:42.421080+00:00",
     "items": {},
     "notices": {
       "LICENSE": "6ff95fd9dde4899151c5df833cd6cc4f7b4335db"
@@ -1703,7 +1696,7 @@
     "notice_scan_complete": true
   },
   "teeks99/weewx-notify": {
-    "captured_at": "2026-11-27T13:08:21.763050+00:00",
+    "captured_at": "2026-12-04T13:49:42.709579+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -1711,7 +1704,7 @@
     "notice_scan_complete": true
   },
   "tkeffer/weewx-climate": {
-    "captured_at": "2026-11-27T13:08:22.225162+00:00",
+    "captured_at": "2026-12-04T13:49:43.359498+00:00",
     "items": {},
     "notices": {
       "LICENSE.txt": "0a041280bd00a9d068f503b8ee7ce35214bd24a1"
@@ -1719,7 +1712,7 @@
     "notice_scan_complete": true
   },
   "tsoodla/weewx-luxtronik": {
-    "captured_at": "2026-11-27T13:08:22.842020+00:00",
+    "captured_at": "2026-12-04T13:49:43.326138+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -1727,7 +1720,7 @@
     "notice_scan_complete": true
   },
   "weewx-extensions/pushover": {
-    "captured_at": "2026-11-27T13:08:24.169971+00:00",
+    "captured_at": "2026-12-04T13:49:44.792249+00:00",
     "items": {
       "1": {
         "title": "Value",
@@ -1742,7 +1735,7 @@
     "notice_scan_complete": true
   },
   "weewx-mqtt/publish": {
-    "captured_at": "2026-11-27T13:08:24.184152+00:00",
+    "captured_at": "2026-12-04T13:49:44.541174+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -2455,7 +2448,7 @@
     "notice_scan_complete": true
   },
   "RandomReaper/weewx-zabbix": {
-    "captured_at": "2026-11-27T13:08:15.695690+00:00",
+    "captured_at": "2026-12-04T13:49:38.498522+00:00",
     "items": {
       "10": {
         "title": "Added a Template for WeeWX",
@@ -2488,7 +2481,7 @@
     "notice_scan_complete": true
   },
   "matthewwall/weewx-csv": {
-    "captured_at": "2026-11-27T13:08:16.337454+00:00",
+    "captured_at": "2026-12-04T13:49:38.438684+00:00",
     "items": {
       "2": {
         "title": "CSV contains wrong data",
@@ -2509,7 +2502,7 @@
     "notice_scan_complete": true
   },
   "matthewwall/weewx-meteotemplate": {
-    "captured_at": "2026-11-27T13:08:18.223782+00:00",
+    "captured_at": "2026-12-04T13:49:40.342475+00:00",
     "items": {
       "12": {
         "title": "altri dati da spedire a meteotemplate con la tua estensione",
@@ -2536,7 +2529,7 @@
     "notice_scan_complete": true
   },
   "matthewwall/weewx-owm": {
-    "captured_at": "2026-11-27T13:08:20.273168+00:00",
+    "captured_at": "2026-12-04T13:49:41.777116+00:00",
     "items": {
       "4": {
         "title": "Update readme.txt",
@@ -2612,7 +2605,7 @@
     "notice_scan_complete": true
   },
   "LapplandsCohan/weewx-temperaturnu": {
-    "captured_at": "2026-11-27T13:08:10.134779+00:00",
+    "captured_at": "2026-12-04T13:49:34.394306+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -2620,7 +2613,7 @@
     "notice_scan_complete": true
   },
   "Millardiang/weewx-data-ingest": {
-    "captured_at": "2026-11-27T13:08:10.187282+00:00",
+    "captured_at": "2026-12-04T13:49:34.416129+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -2628,7 +2621,7 @@
     "notice_scan_complete": true
   },
   "matthewwall/weewx-taptap": {
-    "captured_at": "2026-11-27T13:08:17.323551+00:00",
+    "captured_at": "2026-12-04T13:49:39.471757+00:00",
     "items": {},
     "notices": {
       "license": "94a045322262546cfb9d72561e1d587b5c2ffb1e"
@@ -2636,7 +2629,7 @@
     "notice_scan_complete": true
   },
   "weewx-contrib/weewx-ecowitt_local_http": {
-    "captured_at": "2026-11-27T13:08:23.197830+00:00",
+    "captured_at": "2026-12-04T13:49:43.872169+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -3170,7 +3163,7 @@
     "notice_scan_complete": true
   },
   "glennmckechnie/weewx-mastodon": {
-    "captured_at": "2026-11-27T13:08:13.972823+00:00",
+    "captured_at": "2026-12-04T13:49:37.224576+00:00",
     "items": {
       "2": {
         "title": "Mastodon.py User Agent",
@@ -3191,7 +3184,7 @@
     "notice_scan_complete": true
   },
   "sbsrouteur/weewx-opensensemap": {
-    "captured_at": "2026-11-27T13:08:24.308546+00:00",
+    "captured_at": "2026-12-04T13:49:44.541485+00:00",
     "items": {
       "3": {
         "title": "Fix missing unit group in sensor conversion",
@@ -3204,7 +3197,7 @@
     "notice_scan_complete": true
   },
   "weewx-packages/weewx-archivecheck": {
-    "captured_at": "2026-11-27T13:08:25.565136+00:00",
+    "captured_at": "2026-12-04T13:49:45.501576+00:00",
     "items": {},
     "notices": {
       "LICENSE.txt": "94a045322262546cfb9d72561e1d587b5c2ffb1e"
@@ -3236,7 +3229,7 @@
     "notice_scan_complete": true
   },
   "weewx-packages/weewx-ambient-http-push": {
-    "captured_at": "2026-11-27T13:08:24.590223+00:00",
+    "captured_at": "2026-12-04T13:49:44.848623+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
