@@ -682,7 +682,7 @@
     "notice_scan_complete": true
   },
   "Cosmospacedog/weewx-metrics": {
-    "captured_at": "2026-12-03T03:10:17.880318+00:00",
+    "captured_at": "2026-12-09T17:23:26.548922+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -690,7 +690,7 @@
     "notice_scan_complete": true
   },
   "MichaelStrommer-dreiS/weewx-skyvex": {
-    "captured_at": "2026-12-03T03:10:17.921202+00:00",
+    "captured_at": "2026-12-09T17:23:26.887476+00:00",
     "items": {
       "1": {
         "title": "skyvex has a page on the weewx wiki",
@@ -705,7 +705,7 @@
     "notice_scan_complete": true
   },
   "Millardiang/weewx-carbonsteel-series": {
-    "captured_at": "2026-12-03T03:10:17.724647+00:00",
+    "captured_at": "2026-12-09T17:23:26.507240+00:00",
     "items": {},
     "notices": {
       "CS/fonts/Lexend-OFL.txt": "6c35713d3e414367b9b2d9bba14d9d39c8b750db",
@@ -720,7 +720,7 @@
     "notice_scan_complete": true
   },
   "Millardiang/weewx-ecowittGateway": {
-    "captured_at": "2026-12-03T03:10:18.690539+00:00",
+    "captured_at": "2026-12-09T17:23:27.698178+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -728,7 +728,7 @@
     "notice_scan_complete": true
   },
   "cavedon/weewx-aprs": {
-    "captured_at": "2026-12-03T03:10:22.618382+00:00",
+    "captured_at": "2026-12-09T17:23:32.128399+00:00",
     "items": {
       "7": {
         "title": "weewx APRS crash",
@@ -755,7 +755,7 @@
     "notice_scan_complete": true
   },
   "chaunceygardiner/weewx-purple": {
-    "captured_at": "2026-12-03T03:10:20.999687+00:00",
+    "captured_at": "2026-12-09T17:23:30.538288+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
@@ -764,7 +764,7 @@
     "notice_scan_complete": true
   },
   "glennmckechnie/weewx-uradmon": {
-    "captured_at": "2026-12-03T03:10:22.390483+00:00",
+    "captured_at": "2026-12-09T17:23:31.021241+00:00",
     "items": {
       "5": {
         "title": "Languages, over to you...",
@@ -779,7 +779,7 @@
     "notice_scan_complete": true
   },
   "iiseppi/wlip-emulator": {
-    "captured_at": "2026-12-03T03:10:22.503631+00:00",
+    "captured_at": "2026-12-09T17:23:32.117557+00:00",
     "items": {
       "8": {
         "title": "Emulate serial console",
@@ -794,7 +794,7 @@
     "notice_scan_complete": true
   },
   "livysdad27/tempestWS": {
-    "captured_at": "2026-12-03T03:10:24.059933+00:00",
+    "captured_at": "2026-12-09T17:23:33.230655+00:00",
     "items": {
       "17": {
         "title": "does driver use rapid wind packets or obs_st?",
@@ -890,7 +890,7 @@
     "notice_scan_complete": true
   },
   "open-astro/weewx-conditions": {
-    "captured_at": "2026-12-03T03:10:25.062551+00:00",
+    "captured_at": "2026-12-09T17:23:35.426288+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -898,7 +898,7 @@
     "notice_scan_complete": true
   },
   "roe-dl/weathericons": {
-    "captured_at": "2026-12-03T03:10:25.381225+00:00",
+    "captured_at": "2026-12-09T17:23:35.795989+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -906,7 +906,7 @@
     "notice_scan_complete": true
   },
   "roe-dl/weewx-GTS": {
-    "captured_at": "2026-12-03T03:10:25.871643+00:00",
+    "captured_at": "2026-12-09T17:23:36.711025+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -914,7 +914,7 @@
     "notice_scan_complete": true
   },
   "roe-dl/weewx-airQ": {
-    "captured_at": "2026-12-03T03:10:26.419552+00:00",
+    "captured_at": "2026-12-09T17:23:37.001322+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -922,8 +922,32 @@
     "notice_scan_complete": true
   },
   "thomaslehmann1234/datenerfassung-ortsnetz-auslastung": {
-    "captured_at": "2026-12-03T03:10:32.726648+00:00",
+    "captured_at": "2026-12-09T17:23:48.363033+00:00",
     "items": {
+      "78": {
+        "title": "Shelly Pro 3 EM mit 63 A",
+        "url": "https://github.com/thomaslehmann1234/datenerfassung-ortsnetz-auslastung/issues/78",
+        "kind": "issue",
+        "digest": "457fdbdf1f6bb5a41d36c00fa3ca8f6ecbd1cdeebffe1e1f3c037f251d44cbd9"
+      },
+      "77": {
+        "title": "Frage: Scheinleistung/Leistungsfaktor aus U \u00d7 I je Phase berechnen \u2013 zul\u00e4ssig?",
+        "url": "https://github.com/thomaslehmann1234/datenerfassung-ortsnetz-auslastung/issues/77",
+        "kind": "issue",
+        "digest": "bdce70f991cd6f841cb8a568d6d2651216038faa873e01acd82651a4b03b28f8"
+      },
+      "75": {
+        "title": "README: OpenEMS als Integration aufnehmen",
+        "url": "https://github.com/thomaslehmann1234/datenerfassung-ortsnetz-auslastung/pull/75",
+        "kind": "PR",
+        "digest": "292db5aac9938437ce70ba6b1af852e2e80fc2b2a24074ef8442847617df81c7"
+      },
+      "74": {
+        "title": "FYI: Support for Ortsnetzauslastung is now in OpenEMS available",
+        "url": "https://github.com/thomaslehmann1234/datenerfassung-ortsnetz-auslastung/issues/74",
+        "kind": "issue",
+        "digest": "c6868add2d6cb952cf17f5832e1245b4f64c2ff6692e95ecf1e7817e5a4ee439"
+      },
       "70": {
         "title": "Anleitung sensoren anlegen in HA in sensors.yaml datei",
         "url": "https://github.com/thomaslehmann1234/datenerfassung-ortsnetz-auslastung/issues/70",
@@ -934,13 +958,13 @@
         "title": "ioBroker-Adapter: ortsnetz-auslastung",
         "url": "https://github.com/thomaslehmann1234/datenerfassung-ortsnetz-auslastung/pull/68",
         "kind": "PR",
-        "digest": "0d036f41db558fa43a387dcb4219826cfe8a94f22695aa7720208afc6b635cac"
+        "digest": "ff6201313a4719ba9d958823319ac4ab06d6c09514296a092be77fe0cc5fe6d5"
       },
       "62": {
         "title": "Go E wall Box mit MQTT in Node Red nach Datenerfassung Ortznetz ",
         "url": "https://github.com/thomaslehmann1234/datenerfassung-ortsnetz-auslastung/pull/62",
         "kind": "PR",
-        "digest": "1789cf8fd552204c07c7d366b44d0dcced3b11a1091f528d23d4838057feb548"
+        "digest": "c6df6ab32919e67242e854377d653c2f40294ca3f2c26dc27560044c42529e2a"
       },
       "44": {
         "title": "Contribution: Node-RED Flow for Victron / Venus OS (Cerbo GX)",
@@ -968,7 +992,7 @@
     "notice_scan_complete": true
   },
   "tkeffer/filepile": {
-    "captured_at": "2026-12-03T03:10:29.068463+00:00",
+    "captured_at": "2026-12-09T17:23:39.808738+00:00",
     "items": {},
     "notices": {
       "LICENSE.txt": "0a041280bd00a9d068f503b8ee7ce35214bd24a1"
@@ -976,7 +1000,7 @@
     "notice_scan_complete": true
   },
   "tkeffer/import-wlk": {
-    "captured_at": "2026-12-03T03:10:29.717750+00:00",
+    "captured_at": "2026-12-09T17:23:40.995551+00:00",
     "items": {},
     "notices": {
       "LICENSE.txt": "94a045322262546cfb9d72561e1d587b5c2ffb1e"
@@ -984,7 +1008,7 @@
     "notice_scan_complete": true
   },
   "tkeffer/weewx-xaggs": {
-    "captured_at": "2026-12-03T03:10:30.523869+00:00",
+    "captured_at": "2026-12-09T17:23:42.288255+00:00",
     "items": {
       "4": {
         "title": "Support `sum`",
@@ -999,7 +1023,7 @@
     "notice_scan_complete": true
   },
   "weewx-packages/weewx-livedata": {
-    "captured_at": "2026-12-03T03:10:31.424502+00:00",
+    "captured_at": "2026-12-09T17:23:43.463537+00:00",
     "items": {},
     "notices": {
       "LICENSE.txt": "94a045322262546cfb9d72561e1d587b5c2ffb1e"
@@ -1007,7 +1031,7 @@
     "notice_scan_complete": true
   },
   "ziti/weewx-rtsp-image": {
-    "captured_at": "2026-12-03T03:10:34.302882+00:00",
+    "captured_at": "2026-12-09T17:23:47.175721+00:00",
     "items": {
       "18": {
         "title": "chore: update ruff requirement from >=0.17.4 to >=0.17.6",
@@ -1022,7 +1046,7 @@
     "notice_scan_complete": true
   },
   "ziti/weewx-sftp": {
-    "captured_at": "2026-12-03T03:10:32.768499+00:00",
+    "captured_at": "2026-12-09T17:23:44.994024+00:00",
     "items": {},
     "notices": {
       "license": "94a045322262546cfb9d72561e1d587b5c2ffb1e"
@@ -2135,7 +2159,7 @@
     "notice_scan_complete": true
   },
   "Buco7854/weewx-netatmo": {
-    "captured_at": "2026-12-03T03:10:17.600654+00:00",
+    "captured_at": "2026-12-09T17:23:26.382082+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -2143,7 +2167,7 @@
     "notice_scan_complete": true
   },
   "matthewwall/weewx-cmon": {
-    "captured_at": "2026-12-03T03:10:24.474463+00:00",
+    "captured_at": "2026-12-09T17:23:34.603002+00:00",
     "items": {
       "4": {
         "title": "After upgrade to weewx 5.02, cmon.py crashes weewx on trying to access docker overlay",
@@ -2170,7 +2194,7 @@
     "notice_scan_complete": true
   },
   "matthewwall/weewx-meteostick": {
-    "captured_at": "2026-12-03T03:10:29.093697+00:00",
+    "captured_at": "2026-12-09T17:23:40.502042+00:00",
     "items": {
       "11": {
         "title": "Restart after timeout implemented",
@@ -2197,7 +2221,7 @@
     "notice_scan_complete": true
   },
   "matthewwall/weewx-wxt5x0": {
-    "captured_at": "2026-12-03T03:10:28.194791+00:00",
+    "captured_at": "2026-12-09T17:23:38.574828+00:00",
     "items": {
       "13": {
         "title": "WeeWX dies when WXT5x0Driver loses connection",
@@ -2236,7 +2260,7 @@
     "notice_scan_complete": true
   },
   "sulrich/weewx-prompush": {
-    "captured_at": "2026-12-03T03:10:28.734394+00:00",
+    "captured_at": "2026-12-09T17:23:40.302949+00:00",
     "items": {
       "6": {
         "title": "Bump requests from 2.10.0 to 2.20.0",
@@ -2735,7 +2759,7 @@
     "notice_scan_complete": true
   },
   "Millardiang/weewx-stackedwindrose26": {
-    "captured_at": "2026-12-03T03:10:18.913610+00:00",
+    "captured_at": "2026-12-09T17:23:27.751878+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
@@ -2744,7 +2768,7 @@
     "notice_scan_complete": true
   },
   "bakerkj/weewx-purpleair": {
-    "captured_at": "2026-12-03T03:10:23.802897+00:00",
+    "captured_at": "2026-12-09T17:23:34.270993+00:00",
     "items": {
       "33": {
         "title": "Display the AQi rating number?",
@@ -2789,7 +2813,7 @@
     "notice_scan_complete": true
   },
   "bellrichm/WeeWX-Extras": {
-    "captured_at": "2026-12-03T03:10:19.948916+00:00",
+    "captured_at": "2026-12-09T17:23:29.317552+00:00",
     "items": {
       "4": {
         "title": "[observationtime] Support a configurable dateTime field",
@@ -2817,33 +2841,8 @@
     "notice_scan_complete": true
   },
   "brewster76/fuzzy-archer": {
-    "captured_at": "2026-12-03T03:10:21.088379+00:00",
-    "items": {
-      "201": {
-        "title": "Unit not displayed (\u00b5S/cm)",
-        "url": "https://github.com/brewster76/fuzzy-archer/issues/201",
-        "kind": "issue",
-        "digest": "7b3ba9ef110862e29f030e76b1e91936b6a216c825f34bbbaccbc1f086b4b7b7"
-      },
-      "162": {
-        "title": "UV yAxis Interval",
-        "url": "https://github.com/brewster76/fuzzy-archer/issues/162",
-        "kind": "issue",
-        "digest": "fe806aa47f8363e1d7f2298b6d68ae5455cd3804d037b416d98a010c9f16489d"
-      },
-      "114": {
-        "title": "Wind vector is missing",
-        "url": "https://github.com/brewster76/fuzzy-archer/issues/114",
-        "kind": "issue",
-        "digest": "e672a644c7acaf403043830597fecde6c44ad650aee6b5490bc29b37df2e6657"
-      },
-      "105": {
-        "title": "Replace all legacy charts with Apache ECharts",
-        "url": "https://github.com/brewster76/fuzzy-archer/issues/105",
-        "kind": "issue",
-        "digest": "930c78b2755f5fd9d22d9a296fa569f466bb37c38a4ef1f987e4916c01ec9d65"
-      }
-    },
+    "captured_at": "2026-12-09T17:23:29.218607+00:00",
+    "items": {},
     "notices": {
       "LICENSE": "d7f105139782ab695d86613e343916f7372f4ac0",
       "skins/Bootstrap/font/OFL.txt": "1fd9f8e65d07e0e5fcecba4386b28910ebffa456",
@@ -2858,7 +2857,7 @@
     "notice_scan_complete": true
   },
   "tkeffer/weewx-time_since": {
-    "captured_at": "2026-12-03T03:10:30.051134+00:00",
+    "captured_at": "2026-12-09T17:23:41.565242+00:00",
     "items": {},
     "notices": {
       "LICENSE.txt": "0a041280bd00a9d068f503b8ee7ce35214bd24a1"
@@ -2866,7 +2865,7 @@
     "notice_scan_complete": true
   },
   "weewx-contrib/sds011-mqtt": {
-    "captured_at": "2026-12-03T03:10:30.619721+00:00",
+    "captured_at": "2026-12-09T17:23:42.355497+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
@@ -2874,7 +2873,7 @@
     "notice_scan_complete": true
   },
   "weewx-contrib/stackedwindrose-extension": {
-    "captured_at": "2026-12-03T03:10:31.042499+00:00",
+    "captured_at": "2026-12-09T17:23:42.897356+00:00",
     "items": {},
     "notices": {},
     "notice_scan_complete": true
@@ -3213,7 +3212,7 @@
     "notice_scan_complete": true
   },
   "weewx-packages/weewx-station-admin": {
-    "captured_at": "2026-12-03T03:10:31.608096+00:00",
+    "captured_at": "2026-12-09T17:23:43.653185+00:00",
     "items": {},
     "notices": {
       "LICENSE": "94a045322262546cfb9d72561e1d587b5c2ffb1e"
@@ -3221,7 +3220,7 @@
     "notice_scan_complete": true
   },
   "weewx-packages/weewx-tempest-udp": {
-    "captured_at": "2026-12-03T03:10:32.076821+00:00",
+    "captured_at": "2026-12-09T17:23:44.188394+00:00",
     "items": {},
     "notices": {
       "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
