@@ -1201,7 +1201,7 @@
   },
   "FColinet/WeeWX-ModbusTCP-driver": {
     "url": "https://github.com/FColinet/WeeWX-ModbusTCP-driver.wiki.git",
-    "checked_at": "2026-12-04T04:49:39.836475+00:00",
+    "checked_at": "2026-12-10T18:56:53.191431+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1209,7 +1209,7 @@
   },
   "Millardiang/weewx-ecowitt_console_emulator": {
     "url": "https://github.com/Millardiang/weewx-ecowitt_console_emulator.wiki.git",
-    "checked_at": "2026-12-04T04:49:39.836702+00:00",
+    "checked_at": "2026-12-10T18:56:53.191629+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1217,7 +1217,7 @@
   },
   "WernerKr/davisconsoleapi": {
     "url": "https://github.com/WernerKr/davisconsoleapi.wiki.git",
-    "checked_at": "2026-12-04T04:49:40.188279+00:00",
+    "checked_at": "2026-12-10T18:56:53.364927+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1225,7 +1225,7 @@
   },
   "chaunceygardiner/weewx-airgradient": {
     "url": "https://github.com/chaunceygardiner/weewx-airgradient.wiki.git",
-    "checked_at": "2026-12-04T04:49:40.189503+00:00",
+    "checked_at": "2026-12-10T18:56:53.382987+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1233,7 +1233,7 @@
   },
   "chaunceygardiner/weewx-celestial": {
     "url": "https://github.com/chaunceygardiner/weewx-celestial.wiki.git",
-    "checked_at": "2026-12-04T04:49:40.198471+00:00",
+    "checked_at": "2026-12-10T18:56:53.426032+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1241,7 +1241,7 @@
   },
   "chaunceygardiner/weewx-forecast": {
     "url": "https://github.com/chaunceygardiner/weewx-forecast.wiki.git",
-    "checked_at": "2026-12-04T04:49:40.448260+00:00",
+    "checked_at": "2026-12-10T18:56:53.548444+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1249,7 +1249,7 @@
   },
   "chaunceygardiner/weewx-loopdata": {
     "url": "https://github.com/chaunceygardiner/weewx-loopdata.wiki.git",
-    "checked_at": "2026-12-04T04:49:40.528740+00:00",
+    "checked_at": "2026-12-10T18:56:53.560869+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1257,7 +1257,7 @@
   },
   "chaunceygardiner/weewx-xtide": {
     "url": "https://github.com/chaunceygardiner/weewx-xtide.wiki.git",
-    "checked_at": "2026-12-04T04:49:40.545897+00:00",
+    "checked_at": "2026-12-10T18:56:53.571576+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1265,7 +1265,7 @@
   },
   "evilbunny2008/SinceLastArchiveAccumulator": {
     "url": "https://github.com/evilbunny2008/SinceLastArchiveAccumulator.wiki.git",
-    "checked_at": "2026-12-04T04:49:40.546440+00:00",
+    "checked_at": "2026-12-10T18:56:53.604572+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1273,7 +1273,7 @@
   },
   "glennmckechnie/weewx-owfs": {
     "url": "https://github.com/glennmckechnie/weewx-owfs.wiki.git",
-    "checked_at": "2026-12-04T04:49:40.854911+00:00",
+    "checked_at": "2026-12-10T18:56:53.752092+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1281,7 +1281,7 @@
   },
   "jonathankoren/weewx-aqi": {
     "url": "https://github.com/jonathankoren/weewx-aqi.wiki.git",
-    "checked_at": "2026-12-04T04:49:40.875969+00:00",
+    "checked_at": "2026-12-10T18:56:53.780497+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1289,7 +1289,7 @@
   },
   "jonotaegi/weewx-wll": {
     "url": "https://github.com/jonotaegi/weewx-wll.wiki.git",
-    "checked_at": "2026-12-04T04:49:41.101494+00:00",
+    "checked_at": "2026-12-10T18:56:53.909102+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1297,7 +1297,7 @@
   },
   "matthewwall/weewx-crt": {
     "url": "https://github.com/matthewwall/weewx-crt.wiki.git",
-    "checked_at": "2026-12-04T04:49:41.186449+00:00",
+    "checked_at": "2026-12-10T18:56:53.950873+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1305,7 +1305,7 @@
   },
   "matthewwall/weewx-influx": {
     "url": "https://github.com/matthewwall/weewx-influx.wiki.git",
-    "checked_at": "2026-12-04T04:49:41.191258+00:00",
+    "checked_at": "2026-12-10T18:56:53.960900+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1313,7 +1313,7 @@
   },
   "matthewwall/weewx-tfrc": {
     "url": "https://github.com/matthewwall/weewx-tfrc.wiki.git",
-    "checked_at": "2026-12-04T04:49:41.274640+00:00",
+    "checked_at": "2026-12-10T18:56:53.989116+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1321,7 +1321,7 @@
   },
   "matthewwall/weewx-twitter": {
     "url": "https://github.com/matthewwall/weewx-twitter.wiki.git",
-    "checked_at": "2026-12-04T04:49:41.418191+00:00",
+    "checked_at": "2026-12-10T18:56:54.085439+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1329,7 +1329,7 @@
   },
   "matthewwall/weewx-vedirect": {
     "url": "https://github.com/matthewwall/weewx-vedirect.wiki.git",
-    "checked_at": "2026-12-04T04:49:41.513233+00:00",
+    "checked_at": "2026-12-10T18:56:54.120726+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1337,7 +1337,7 @@
   },
   "raymondelooff/weewx-pusher": {
     "url": "https://github.com/raymondelooff/weewx-pusher.wiki.git",
-    "checked_at": "2026-12-04T04:49:41.587113+00:00",
+    "checked_at": "2026-12-10T18:56:54.169805+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1345,7 +1345,7 @@
   },
   "roe-dl/weewx-rwsa": {
     "url": "https://github.com/roe-dl/weewx-rwsa.wiki.git",
-    "checked_at": "2026-12-04T04:49:41.757174+00:00",
+    "checked_at": "2026-12-10T18:56:54.272774+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1353,15 +1353,15 @@
   },
   "roe-dl/weewx-snmp": {
     "url": "https://github.com/roe-dl/weewx-snmp.wiki.git",
-    "checked_at": "2026-12-04T04:49:41.831672+00:00",
+    "checked_at": "2026-12-10T18:56:54.301952+00:00",
     "status": "saved",
-    "last_verified": "2026-12-04T04:49:41.831672+00:00",
+    "last_verified": "2026-12-10T18:56:54.301952+00:00",
     "digest": "82886c6d5cbbdde92911d15998b82810ecf21103893fdc992db8ff7a8f72aa14",
     "retained": false
   },
   "tfilo/weewx-interceptor": {
     "url": "https://github.com/tfilo/weewx-interceptor.wiki.git",
-    "checked_at": "2026-12-04T04:49:41.842646+00:00",
+    "checked_at": "2026-12-10T18:56:54.322057+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1369,7 +1369,7 @@
   },
   "tkeffer/weewx-nmea-xdr": {
     "url": "https://github.com/tkeffer/weewx-nmea-xdr.wiki.git",
-    "checked_at": "2026-12-04T04:49:42.090468+00:00",
+    "checked_at": "2026-12-10T18:56:54.444323+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1377,7 +1377,7 @@
   },
   "tkeffer/weewx-wmr89": {
     "url": "https://github.com/tkeffer/weewx-wmr89.wiki.git",
-    "checked_at": "2026-12-04T04:49:42.162912+00:00",
+    "checked_at": "2026-12-10T18:56:54.505520+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1385,7 +1385,7 @@
   },
   "w4kus/weewx-weepe": {
     "url": "https://github.com/w4kus/weewx-weepe.wiki.git",
-    "checked_at": "2026-12-04T04:49:42.217738+00:00",
+    "checked_at": "2026-12-10T18:56:54.513765+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1393,7 +1393,7 @@
   },
   "weewx-contrib/weewx-NovaSDS011": {
     "url": "https://github.com/weewx-contrib/weewx-NovaSDS011.wiki.git",
-    "checked_at": "2026-12-04T04:49:42.223681+00:00",
+    "checked_at": "2026-12-10T18:56:54.520069+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1401,15 +1401,15 @@
   },
   "weewx-extensions/aqi-xtype": {
     "url": "https://github.com/weewx-extensions/aqi-xtype.wiki.git",
-    "checked_at": "2026-12-04T04:49:42.405524+00:00",
+    "checked_at": "2026-12-10T18:56:54.630581+00:00",
     "status": "saved",
-    "last_verified": "2026-12-04T04:49:42.405524+00:00",
+    "last_verified": "2026-12-10T18:56:54.630581+00:00",
     "digest": "b8a239184ef1ee4e175b2c22213b419ada8c57e7fcb186ec6455597a3ed05e8d",
     "retained": false
   },
   "weewx-packages/weewx": {
     "url": "https://github.com/weewx-packages/weewx.wiki.git",
-    "checked_at": "2026-12-04T04:49:42.557033+00:00",
+    "checked_at": "2026-12-10T18:56:54.720295+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1417,7 +1417,7 @@
   },
   "weewx-packages/weewx-NovaSDS011": {
     "url": "https://github.com/weewx-packages/weewx-NovaSDS011.wiki.git",
-    "checked_at": "2026-12-04T04:49:42.811883+00:00",
+    "checked_at": "2026-12-10T18:56:54.855838+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1425,7 +1425,7 @@
   },
   "weewx-packages/weewx-airgradient": {
     "url": "https://github.com/weewx-packages/weewx-airgradient.wiki.git",
-    "checked_at": "2026-12-04T04:49:42.835357+00:00",
+    "checked_at": "2026-12-10T18:56:54.864827+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1433,7 +1433,7 @@
   },
   "weewx-packages/weewx-aqi": {
     "url": "https://github.com/weewx-packages/weewx-aqi.wiki.git",
-    "checked_at": "2026-12-04T04:49:42.878602+00:00",
+    "checked_at": "2026-12-10T18:56:54.892627+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1441,7 +1441,7 @@
   },
   "weewx-packages/weewx-aqi-xtype": {
     "url": "https://github.com/weewx-packages/weewx-aqi-xtype.wiki.git",
-    "checked_at": "2026-12-04T04:49:42.891120+00:00",
+    "checked_at": "2026-12-10T18:56:54.907926+00:00",
     "status": "disabled",
     "last_verified": null,
     "digest": null,
@@ -1449,7 +1449,7 @@
   },
   "weewx-packages/weewx-celestial": {
     "url": "https://github.com/weewx-packages/weewx-celestial.wiki.git",
-    "checked_at": "2026-12-04T04:49:43.143626+00:00",
+    "checked_at": "2026-12-10T18:56:55.023588+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1457,7 +1457,7 @@
   },
   "weewx-packages/weewx-crt": {
     "url": "https://github.com/weewx-packages/weewx-crt.wiki.git",
-    "checked_at": "2026-12-04T04:49:43.145586+00:00",
+    "checked_at": "2026-12-10T18:56:55.059553+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1465,7 +1465,7 @@
   },
   "weewx-packages/weewx-davisconsoleapi": {
     "url": "https://github.com/weewx-packages/weewx-davisconsoleapi.wiki.git",
-    "checked_at": "2026-12-04T04:49:43.238535+00:00",
+    "checked_at": "2026-12-10T18:56:55.085166+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1473,7 +1473,7 @@
   },
   "weewx-packages/weewx-ecowitt_console_emulator": {
     "url": "https://github.com/weewx-packages/weewx-ecowitt_console_emulator.wiki.git",
-    "checked_at": "2026-12-04T04:49:43.462826+00:00",
+    "checked_at": "2026-12-10T18:56:55.188201+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1481,7 +1481,7 @@
   },
   "weewx-packages/weewx-forecast": {
     "url": "https://github.com/weewx-packages/weewx-forecast.wiki.git",
-    "checked_at": "2026-12-04T04:49:43.468569+00:00",
+    "checked_at": "2026-12-10T18:56:55.241254+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1489,7 +1489,7 @@
   },
   "weewx-packages/weewx-influx": {
     "url": "https://github.com/weewx-packages/weewx-influx.wiki.git",
-    "checked_at": "2026-12-04T04:49:43.549837+00:00",
+    "checked_at": "2026-12-10T18:56:55.267151+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1497,7 +1497,7 @@
   },
   "weewx-packages/weewx-interceptor": {
     "url": "https://github.com/weewx-packages/weewx-interceptor.wiki.git",
-    "checked_at": "2026-12-04T04:49:43.784636+00:00",
+    "checked_at": "2026-12-10T18:56:55.356159+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1505,7 +1505,7 @@
   },
   "weewx-packages/weewx-loopdata": {
     "url": "https://github.com/weewx-packages/weewx-loopdata.wiki.git",
-    "checked_at": "2026-12-04T04:49:43.785230+00:00",
+    "checked_at": "2026-12-10T18:56:55.406135+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1513,7 +1513,7 @@
   },
   "weewx-packages/weewx-modbus-tcp": {
     "url": "https://github.com/weewx-packages/weewx-modbus-tcp.wiki.git",
-    "checked_at": "2026-12-04T04:49:43.803188+00:00",
+    "checked_at": "2026-12-10T18:56:55.446502+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1521,7 +1521,7 @@
   },
   "weewx-packages/weewx-nmea-xdr": {
     "url": "https://github.com/weewx-packages/weewx-nmea-xdr.wiki.git",
-    "checked_at": "2026-12-04T04:49:43.857642+00:00",
+    "checked_at": "2026-12-10T18:56:55.455509+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1529,7 +1529,7 @@
   },
   "weewx-packages/weewx-owfs": {
     "url": "https://github.com/weewx-packages/weewx-owfs.wiki.git",
-    "checked_at": "2026-12-04T04:49:44.106909+00:00",
+    "checked_at": "2026-12-10T18:56:55.560055+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1537,7 +1537,7 @@
   },
   "weewx-packages/weewx-pusher": {
     "url": "https://github.com/weewx-packages/weewx-pusher.wiki.git",
-    "checked_at": "2026-12-04T04:49:44.111571+00:00",
+    "checked_at": "2026-12-10T18:56:55.577441+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1545,7 +1545,7 @@
   },
   "weewx-packages/weewx-rwsa": {
     "url": "https://github.com/weewx-packages/weewx-rwsa.wiki.git",
-    "checked_at": "2026-12-04T04:49:44.114622+00:00",
+    "checked_at": "2026-12-10T18:56:55.630264+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1553,7 +1553,7 @@
   },
   "weewx-packages/weewx-since-last-archive-accumulator": {
     "url": "https://github.com/weewx-packages/weewx-since-last-archive-accumulator.wiki.git",
-    "checked_at": "2026-12-04T04:49:44.165794+00:00",
+    "checked_at": "2026-12-10T18:56:55.635403+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1561,7 +1561,7 @@
   },
   "weewx-packages/weewx-snmp": {
     "url": "https://github.com/weewx-packages/weewx-snmp.wiki.git",
-    "checked_at": "2026-12-04T04:49:44.420094+00:00",
+    "checked_at": "2026-12-10T18:56:55.739220+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1569,7 +1569,7 @@
   },
   "weewx-packages/weewx-tfrc": {
     "url": "https://github.com/weewx-packages/weewx-tfrc.wiki.git",
-    "checked_at": "2026-12-04T04:49:44.435935+00:00",
+    "checked_at": "2026-12-10T18:56:55.750165+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1577,7 +1577,7 @@
   },
   "weewx-packages/weewx-twitter": {
     "url": "https://github.com/weewx-packages/weewx-twitter.wiki.git",
-    "checked_at": "2026-12-04T04:49:44.448239+00:00",
+    "checked_at": "2026-12-10T18:56:55.818589+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1585,7 +1585,7 @@
   },
   "weewx-packages/weewx-vedirect": {
     "url": "https://github.com/weewx-packages/weewx-vedirect.wiki.git",
-    "checked_at": "2026-12-04T04:49:44.747609+00:00",
+    "checked_at": "2026-12-10T18:56:55.918665+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1593,7 +1593,7 @@
   },
   "weewx-packages/weewx-weepe": {
     "url": "https://github.com/weewx-packages/weewx-weepe.wiki.git",
-    "checked_at": "2026-12-04T04:49:44.767292+00:00",
+    "checked_at": "2026-12-10T18:56:56.146136+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1601,7 +1601,7 @@
   },
   "weewx-packages/weewx-wll": {
     "url": "https://github.com/weewx-packages/weewx-wll.wiki.git",
-    "checked_at": "2026-12-04T04:49:44.782094+00:00",
+    "checked_at": "2026-12-10T18:56:56.152107+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1609,7 +1609,7 @@
   },
   "weewx-packages/weewx-wmr89": {
     "url": "https://github.com/weewx-packages/weewx-wmr89.wiki.git",
-    "checked_at": "2026-12-04T04:49:45.059683+00:00",
+    "checked_at": "2026-12-10T18:56:56.153388+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1617,7 +1617,7 @@
   },
   "weewx-packages/weewx-xtide": {
     "url": "https://github.com/weewx-packages/weewx-xtide.wiki.git",
-    "checked_at": "2026-12-04T04:49:45.086548+00:00",
+    "checked_at": "2026-12-10T18:56:56.331692+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -1625,10 +1625,10 @@
   },
   "weewx/weewx": {
     "url": "https://github.com/weewx/weewx.wiki.git",
-    "checked_at": "2026-12-04T04:49:45.091061+00:00",
+    "checked_at": "2026-12-10T18:56:56.359354+00:00",
     "status": "saved",
-    "last_verified": "2026-12-04T04:49:45.091061+00:00",
-    "digest": "308ec475972e6d867f381ba2248343b8a79d3292c83c06b4888800c7c3cb577e",
+    "last_verified": "2026-12-10T18:56:56.359354+00:00",
+    "digest": "08626cd479488eaa1c9afc198b754545405e9ceeb988d0e495e724aa2d48e96b",
     "retained": false
   },
   "Cosmospacedog/Gill-WeeWX": {
@@ -2481,7 +2481,7 @@
   },
   "CameronD73/weewx-utilities": {
     "url": "https://github.com/CameronD73/weewx-utilities.wiki.git",
-    "checked_at": "2026-12-04T04:49:39.836075+00:00",
+    "checked_at": "2026-12-10T18:56:53.191058+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -2489,15 +2489,15 @@
   },
   "Daveiano/weewx-wdc": {
     "url": "https://github.com/Daveiano/weewx-wdc.wiki.git",
-    "checked_at": "2026-12-04T04:49:39.836294+00:00",
+    "checked_at": "2026-12-10T18:56:53.191275+00:00",
     "status": "saved",
-    "last_verified": "2026-12-04T04:49:39.836294+00:00",
+    "last_verified": "2026-12-10T18:56:53.191275+00:00",
     "digest": "a75026be54dff2e86416e6198528cef3f73c796be90154bdab0c283377312189",
     "retained": false
   },
   "felddy/weewx-home-assistant": {
     "url": "https://github.com/felddy/weewx-home-assistant.wiki.git",
-    "checked_at": "2026-12-04T04:49:40.781338+00:00",
+    "checked_at": "2026-12-10T18:56:53.746189+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -2505,15 +2505,15 @@
   },
   "glennmckechnie/weewx-wxobs": {
     "url": "https://github.com/glennmckechnie/weewx-wxobs.wiki.git",
-    "checked_at": "2026-12-04T04:49:40.867504+00:00",
+    "checked_at": "2026-12-10T18:56:53.758088+00:00",
     "status": "saved",
-    "last_verified": "2026-12-04T04:49:40.867504+00:00",
+    "last_verified": "2026-12-10T18:56:53.758088+00:00",
     "digest": "bcb8e1cebb6ba61f41e388dfb95df10e4198a2baaf0e1870523f8902f56a7d7e",
     "retained": false
   },
   "mcrossley/SteelSeries-Weather-Gauges": {
     "url": "https://github.com/mcrossley/SteelSeries-Weather-Gauges.wiki.git",
-    "checked_at": "2026-12-04T04:49:41.518660+00:00",
+    "checked_at": "2026-12-10T18:56:54.132540+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -2521,7 +2521,7 @@
   },
   "tkeffer/weewx-brultech": {
     "url": "https://github.com/tkeffer/weewx-brultech.wiki.git",
-    "checked_at": "2026-12-04T04:49:41.903631+00:00",
+    "checked_at": "2026-12-10T18:56:54.341432+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -2529,7 +2529,7 @@
   },
   "weewx-packages/.github": {
     "url": "https://github.com/weewx-packages/.github.wiki.git",
-    "checked_at": "2026-12-04T04:49:42.483589+00:00",
+    "checked_at": "2026-12-10T18:56:54.696743+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -2537,7 +2537,7 @@
   },
   "weewx-packages/SteelSeries-Weather-Gauges": {
     "url": "https://github.com/weewx-packages/SteelSeries-Weather-Gauges.wiki.git",
-    "checked_at": "2026-12-04T04:49:42.556349+00:00",
+    "checked_at": "2026-12-10T18:56:54.719200+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -2545,7 +2545,7 @@
   },
   "weewx-packages/weewx-brultech": {
     "url": "https://github.com/weewx-packages/weewx-brultech.wiki.git",
-    "checked_at": "2026-12-04T04:49:42.891141+00:00",
+    "checked_at": "2026-12-10T18:56:54.907943+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -2553,7 +2553,7 @@
   },
   "weewx-packages/weewx-davis-cloud": {
     "url": "https://github.com/weewx-packages/weewx-davis-cloud.wiki.git",
-    "checked_at": "2026-12-04T04:49:43.196092+00:00",
+    "checked_at": "2026-12-10T18:56:55.063828+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -2561,7 +2561,7 @@
   },
   "weewx-packages/weewx-home-assistant": {
     "url": "https://github.com/weewx-packages/weewx-home-assistant.wiki.git",
-    "checked_at": "2026-12-04T04:49:43.499333+00:00",
+    "checked_at": "2026-12-10T18:56:55.266204+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -2569,7 +2569,7 @@
   },
   "weewx-packages/weewx-utilities": {
     "url": "https://github.com/weewx-packages/weewx-utilities.wiki.git",
-    "checked_at": "2026-12-04T04:49:44.476517+00:00",
+    "checked_at": "2026-12-10T18:56:55.843711+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -2577,7 +2577,7 @@
   },
   "weewx-packages/weewx-wdc": {
     "url": "https://github.com/weewx-packages/weewx-wdc.wiki.git",
-    "checked_at": "2026-12-04T04:49:44.750625+00:00",
+    "checked_at": "2026-12-10T18:56:55.933995+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
@@ -2585,7 +2585,7 @@
   },
   "weewx-packages/weewx-wxobs": {
     "url": "https://github.com/weewx-packages/weewx-wxobs.wiki.git",
-    "checked_at": "2026-12-04T04:49:45.068464+00:00",
+    "checked_at": "2026-12-10T18:56:56.171693+00:00",
     "status": "absent",
     "last_verified": null,
     "digest": null,
